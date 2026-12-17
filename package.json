@@ -1,9 +1,10 @@
 {
   "name": "epub",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "",
-  "main": "index.js",
+  "main": "init.mjs",
   "scripts": {
+    "dev": "node src/init.mjs",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
@@ -12,7 +13,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.29.0",
+      "version": "> 12.0.0",
       "onFail": "download"
     }
   },
